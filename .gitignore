@@ -1,0 +1,65 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+.venv/
+pip-log.txt
+pip-delete-this-directory.txt
+
+# Environment variables
+.env
+.env.*
+
+# Node modules
+node_modules/
+npm-debug.log
+yarn-error.log
+
+# IDE settings
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS specific files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+result.json
+
+# Database
+*.db
+*.sqlite3
+backend/genid_safe.db
+
+# User data directories (Images, IDs, Videos)
+test_assets/
+testing_materials/
+backend/temp_uploads/
+backend/uploads/
+report/
+report.zip
+
+# Video files (Globally ignored as they are large)
+*.mp4
+*.mov
+*.avi
+*.mkv
+*.webm
+*.flv
+*.wmv
+
+# Audio files
+*.mp3
+*.wav
+*.aac
+*.ogg
+*.flac
